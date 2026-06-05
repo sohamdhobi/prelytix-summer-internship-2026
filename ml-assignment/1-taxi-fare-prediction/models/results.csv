@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2
+LightGBM,1.2612,2.0182,0.8635
+RandomForest,1.3607,2.1305,0.8479
+GradientBoosting,1.4701,2.2354,0.8326
+LinearRegression,1.6252,2.4484,0.7991
